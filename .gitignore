@@ -1,0 +1,19 @@
+# Jekyll output
+_site/
+
+# Jekyll caches
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler
+.bundle/
+vendor/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
